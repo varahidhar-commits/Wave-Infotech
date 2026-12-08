@@ -33,3 +33,11 @@ html:not(.motion-ready) .reveal{opacity:1;transform:none}
 }
 @media(min-width:901px){.nav-links{gap:clamp(.85rem,2vw,1.7rem)}}
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}}
+
+.team-portrait,.profile-portrait{display:block;width:100%;height:auto;border-radius:.75rem;background:#101c31}
+.team-portrait{aspect-ratio:1;object-fit:contain;margin-bottom:1rem}
+.profile-layout{display:grid;gap:clamp(1.5rem,5vw,4rem);align-items:center}
+.profile-portrait{max-width:24rem}
+@media(min-width:700px){.profile-layout{grid-template-columns:minmax(0,1fr) minmax(12rem,24rem)}}
+
+.official-company-logo{width:min(60vw,15rem);height:auto;border-radius:1.25rem;margin:0 auto 1.25rem}
