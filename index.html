@@ -318,6 +318,16 @@ footer{margin-top:min(14vw,160px);border-top:1px solid var(--line);padding:40px 
 .founding-card img{width:100%;height:auto;aspect-ratio:1;object-fit:contain;background:var(--navy);border-radius:.7rem}
 .founding-card h3{margin-top:.9rem;font-size:1.2rem}
 .founding-card p{color:var(--muted)}
+/* Homepage recognition */
+.recognition{max-width:1280px;margin:0 auto;padding:clamp(1rem,3vw,2.5rem) 8vw clamp(3rem,8vw,6rem)}
+.recognition-panel{display:grid;grid-template-columns:minmax(0,1fr) clamp(10rem,20vw,13rem);gap:clamp(1.5rem,5vw,4rem);align-items:center;padding:clamp(1.25rem,4vw,3rem);background:var(--panel);border:1px solid var(--line);border-radius:1rem}
+.recognition-label{color:var(--electric-2);font-family:var(--font-head);margin-bottom:.65rem}
+.recognition h2{font-size:clamp(1.5rem,3.6vw,2.65rem);line-height:1.15;max-width:22ch}
+.recognition-summary{margin-top:.85rem;color:var(--silver);max-width:44ch}
+.recognition-artwork{display:block;width:min(100%,13rem);justify-self:end;border-radius:.6rem}
+.recognition-artwork:focus-visible{outline:3px solid var(--electric-2);outline-offset:5px}
+.recognition-artwork img{width:100%;height:auto;border-radius:inherit}
+@media(max-width:620px){.recognition-panel{grid-template-columns:minmax(0,1fr)}.recognition-artwork{justify-self:start;width:min(100%,10rem)}}
 </style>
 </head>
 <body>
@@ -463,6 +473,19 @@ footer{margin-top:min(14vw,160px);border-top:1px solid var(--line);padding:40px 
         <p>Co-Founder</p>
       </article>
     </div>
+  </div>
+</section>
+
+<section id="recognition" class="recognition" aria-labelledby="recognition-title">
+  <div class="recognition-panel">
+    <div>
+      <p class="recognition-label">Recognition</p>
+      <h2 id="recognition-title">SRM Easwari Student Startup Award</h2>
+      <p class="recognition-summary">Presented by Easwari Startup Peravai to Dharshan and Team Wave Infotech.</p>
+    </div>
+    <a class="recognition-artwork" href="/assets/recognition/srm-easwari-student-startup-award.jpg" aria-label="View the SRM Easwari Student Startup Award artwork at full size">
+      <img src="/assets/recognition/srm-easwari-student-startup-award.jpg" width="1024" height="1280" loading="lazy" decoding="async" alt="SRM Easwari Student Startup Award artwork for Team Wave Infotech">
+    </a>
   </div>
 </section>
 
